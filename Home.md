@@ -1,4 +1,9 @@
-<p align="center"><img src="https://kobestars.github.io/kaze/images/kanji-encre-sceau.png" alt="The kanji 風 (wind) in calligraphy, with a vermilion seal" width="140"></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://kobestars.github.io/kaze/images/kanji-washi-sceau.png">
+  <img src="https://kobestars.github.io/kaze/images/kanji-encre-sceau.png" alt="The kanji 風 (wind) in calligraphy, with a vermilion seal" width="140">
+</picture>
+</p>
 
 <h1 align="center">Kaze 風 Wiki</h1>
 
