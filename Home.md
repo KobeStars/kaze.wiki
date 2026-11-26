@@ -1,0 +1,1 @@
+Kaze 風 Wiki
