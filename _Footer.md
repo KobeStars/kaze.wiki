@@ -1,0 +1,1 @@
+Kaze is made by **Kordix Studio** · Code under the [MIT license](https://github.com/KobeStars/kaze/blob/main/LICENSE); the name « Kaze » and the logo are reserved · [Report a bug / Signaler un problème](https://github.com/KobeStars/kaze/issues)
