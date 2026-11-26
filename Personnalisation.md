@@ -16,6 +16,8 @@ Les templates ne touchent ni à la position des onglets, ni à la page d'accueil
 
 ## Thèmes
 
+> Le guide pas à pas : **[Créer son thème](Creer-son-theme)**.
+
 - 6 thèmes : Encre, Washi, Sakura, Nuit de Tokyo, Bambou et Acier.
 - **Fixe**, **selon l'heure** (clair d'une heure à une autre) ou **comme Windows** (mode clair ou sombre).
 - **Créateur de thème** : accent, fonds, texte, barre latérale, onglets, barre d'adresse et bordures, avec une pipette qui prend une couleur n'importe où à l'écran, ou les couleurs d'une image.

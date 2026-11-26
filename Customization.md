@@ -16,6 +16,8 @@ Templates don't touch the tab position, the home page or your per-site rules. Th
 
 ## Themes
 
+> Step-by-step guide: **[Creating your theme](Creating-your-theme)**.
+
 - 6 themes: Ink, Washi, Sakura, Tokyo Night, Bamboo and Steel.
 - **Fixed**, **by time of day** (light from one hour to another) or **like Windows** (light or dark mode).
 - **Theme maker**: change the accent, backgrounds, text, sidebar, tabs, address bar and borders, with an eyedropper that picks a color anywhere on screen, or take the colors from an image.

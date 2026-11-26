@@ -27,6 +27,7 @@ Kaze is a Windows 10 and 11 browser built on Chromium (through Electron), with a
 | [Keyboard shortcuts](Keyboard-shortcuts) | Every shortcut and how to change them |
 | [Kaze Studio](Kaze-Studio) | The built-in code editor with live preview |
 | [Customization](Customization) | Templates, themes, home page, fonts, CSS and JS per site |
+| [Creating your theme](Creating-your-theme) | Step-by-step tutorial: colors, readability, fonts, CSS, sharing |
 | [Privacy](Privacy) | What stays on your PC and what Kaze connects to |
 | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) | Common problems and questions |
 | [Building from source](Building-from-source) | Develop, build and test Kaze |
@@ -43,6 +44,7 @@ Kaze est un navigateur pour Windows 10 et 11, construit sur Chromium (via Electr
 | [Raccourcis clavier](Raccourcis-clavier) | Tous les raccourcis et comment les changer |
 | [Kaze Studio (FR)](Kaze-Studio-FR) | L'éditeur de code intégré avec aperçu en direct |
 | [Personnalisation](Personnalisation) | Templates, thèmes, page d'accueil, polices, CSS et JS par site |
+| [Créer son thème](Creer-son-theme) | Tutoriel pas à pas : couleurs, lisibilité, polices, CSS, partage |
 | [Confidentialité](Confidentialite) | Ce qui reste sur votre PC et ce à quoi Kaze se connecte |
 | [Dépannage et FAQ](Depannage-et-FAQ) | Problèmes courants et questions fréquentes |
 | [Compiler Kaze](Compiler-Kaze) | Développer, compiler et tester Kaze |
